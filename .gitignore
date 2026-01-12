@@ -1,0 +1,5 @@
+.env
+etcd_data/
+minio_data/
+milvus_data/
+volumes/
